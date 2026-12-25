@@ -6,12 +6,12 @@ namespace DemoApp
     {
         public string BuildHeader(string title)
         {
-            return title + Environment.NewLine;
+            return title + vbCrLf;
         }
 
         public int NameLength(string customerName)
         {
-            return customerName.Length;
+            return customerName.Len;
         }
     }
 }
